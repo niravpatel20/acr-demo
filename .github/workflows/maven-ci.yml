@@ -25,3 +25,10 @@ jobs:
 
       - name: Build and run tests
         run: mvn -B clean verify
+
+        # Artificial delay for testing auto-merge
+      - name: Wait for 2 minutes
+        run: |
+          echo "CI build completed. Waiting for 120 seconds..."
+          sleep 120
+          echo "Artificial delay completed."
